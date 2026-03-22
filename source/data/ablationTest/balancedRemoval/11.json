@@ -1,0 +1,136 @@
+{
+    "enablement": {
+      "name": "ENABLEMENT",
+      "score": 4,
+      "constraints": {
+        "individual": {
+          "N": "N presents an action by R (including accepting an offer), unrealized with respect to the context of N",
+          "S": null
+        },
+        "N_S_combination": "R comprehending S increases R's potential ability to perform the action in N"
+      },
+      "intention_of_W": "R's potential ability to perform the action in N increases"
+    },
+    "motivation": {
+      "name": "MOTIVATION",
+      "score": 6,
+      "constraints": {
+        "individual": {
+          "N": "N is an action in which R is the actor (including accepting an offer), unrealized with respect to the context of N",
+          "S": null
+        },
+        "N_S_combination": "Comprehending S increases R's desire to perform action in N"
+      },
+      "intention_of_W": "R's desire to perform action in N is increased"
+    },
+    "elaboration": {
+      "name": "ELABORATION",
+      "score": 4,
+      "constraints": {
+        "individual": {
+          "N": null,
+          "S": null
+        },
+        "N_S_combination": "S presents additional detail about the situation or some element of subject matter which is presented in N or inferentially accessible in N in one or more of the ways listed below. In the list, if N presents the first member of any pair, then S includes the second: set :: member, abstraction :: instance, whole :: part, process :: step, object :: attribute, generalization :: specific"
+      },
+      "intention_of_W": "R recognizes S as providing additional detail for N. R identifies the element of subject matter for which detail is provided."
+    },
+    "evaluation": {
+      "name": "EVALUATION",
+      "score": 4,
+      "constraints": {
+        "individual": {
+          "N": null,
+          "S": null
+        },
+        "N_S_combination": "on N + S: S relates N to degree of W's positive regard toward N."
+      },
+      "intention_of_W": "R recognizes that S assesses N and recognizes the value it assigns"
+    },
+    "non_volitional_result": {
+      "name": "NON-VOLITIONAL RESULT",
+      "score": 5,
+      "constraints": {
+        "individual": {
+          "N": null,
+          "S": "S is not a volitional action"
+        },
+        "N_S_combination": "N caused S; presentation of N is more central to W's purposes in putting forth the N-S combination than is the presentation of S."
+      },
+      "intention_of_W": "R recognizes that N could have caused the situation in S"
+    },
+    "purpose": {
+      "name": "PURPOSE",
+      "score": 7,
+      "constraints": {
+        "individual": {
+          "N": "N is an activity",
+          "S": "S is a situation that is unrealized"
+        },
+        "N_S_combination": "S is to be realized through the activity in N"
+      },
+      "intention_of_W": "R recognizes that the activity in N is initiated in order to realize S"
+    },
+    "solutionhood": {
+      "name": "SOLUTIONHOOD",
+      "score": 5,
+      "constraints": {
+        "individual": {
+          "N": null,
+          "S": "S presents a problem"
+        },
+        "N_S_combination": "N is a solution to the problem presented in S;"
+      },
+      "intention_of_W": "R recognizes N as a solution to the problem presented in S"
+    },
+    "unless": {
+      "name": "UNLESS",
+      "score": 2,
+      "constraints": {
+        "individual": {
+          "N": null,
+          "S": null
+        },
+        "N_S_combination": "S affects the realization of N; N is realized provided that S is not realized"
+      },
+      "intention_of_W": "R recognizes that N is realized provided that S is not realized"
+    },
+    "volitional_result": {
+      "name": "VOLITIONAL RESULT",
+      "score": 7,
+      "constraints": {
+        "individual": {
+          "N": null,
+          "S": "S is a volitional action or a situation that could have arisen from a volitional action"
+        },
+        "N_S_combination": "N could have caused S; presentation of N is more central to W's purposes than is presentation of S;"
+      },
+      "intention_of_W": "R recognizes that N could be a cause for the action or situation in S"
+    },
+    "conjunction": {
+      "name": "CONJUNCTION",
+      "score": 6,
+      "constraints": {
+        "individual": {
+          "N": null,
+          "S": null
+        },
+        "N_S_combination": "The items are conjoined to form a unit in which each item plays a comparable role"
+      },
+      "intention_of_W": "R recognizes that the linked items are conjoined"
+    },
+    "disjunction": {
+      "name": "DISJUNCTION",
+      "score": 7,
+      "constraints": {
+        "individual": {
+          "N": null,
+          "S": null
+        },
+        "N_S_combination": "An item presents a (not necessarily exclusive) alternative for the other(s)"
+      },
+      "intention_of_W": "R recognizes that the linked items are alternatives"
+    }
+  }
+
+

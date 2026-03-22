@@ -1,0 +1,11 @@
+anthropic
+openai
+datasets
+bert_score
+transformers
+pandas
+matplotlib
+seaborn
+numpy
+openpyxl
+sentence_transformers
